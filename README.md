@@ -1,22 +1,22 @@
 <h1 align="center">blacktoshi</h1>
-<p align="center"><b>@jacksonsaifudin</b> · Semarang, Indonesia 🇮🇩</p>
+<p align="center"><b>@jacksonsaifudin</b> · Semarang, Indonesia</p>
 <p align="center"><b>Full-Stack Developer · AI Engineer · Web3 & Bot Developer</b></p>
 <p align="center">I design and ship real software end-to-end — web apps, bots, and games — powered by modern AI tooling.<br/>Everything listed here is live, working software, not coursework.</p>
 
 ---
 
-## 👨‍💻 About me
+## About me
 
-- 🔭 I build **web apps, trading & automation bots, Telegram bots, and browser games** — end-to-end, from design to deployment
-- ⚡ Full-stack: **TypeScript, JavaScript, Python** — React & Three.js on the front end, Node.js on the back end
-- 🧠 AI engineering: LLM integration, multi-agent pipelines, AI coding agents, image / TTS / video generation
-- ⛓️ Web3 development: EVM / BNB Chain & Solana — trading bots, token snipers, on-chain monitoring
-- 🎮 Game development: HTML5 / Three.js — **RUG SWARM** live on CrazyGames
-- 🏆 Hackathon entries: **Cloud9 × JetBrains — Sky's The Limit** (Fearless Draft Organizer) and **SLAY HACKS 2026** (TAMENG)
-- 🏷️ My agent identity in Web3 is **blacktoshi** (`blacktoshi.ai`)
-- 📫 Reach me through GitHub or [Devpost](https://devpost.com/jacksonsaifudin)
+- I build **web apps, trading & automation bots, Telegram bots, and browser games** — end-to-end, from design to deployment
+- Full-stack: **TypeScript, JavaScript, Python** — React & Three.js on the front end, Node.js on the back end
+- AI engineering: LLM integration, multi-agent pipelines, AI coding agents, image / TTS / video generation
+- Web3 development: EVM / BNB Chain & Solana — trading bots, token snipers, on-chain monitoring
+- Game development: HTML5 / Three.js — **RUG SWARM** live on CrazyGames
+- Hackathon entries: **Cloud9 × JetBrains — Sky's The Limit** (Fearless Draft Organizer) and **SLAY HACKS 2026** (TAMENG)
+- My agent identity in Web3 is **blacktoshi** (`blacktoshi.ai`)
+- Reach me through GitHub or [Devpost](https://devpost.com/jacksonsaifudin)
 
-## 🛠️ Skills
+## Skills
 
 **Languages**
 
@@ -35,7 +35,7 @@
 **Media** — video editing (FFmpeg), image editing, audio production, YouTube publishing
 **Tools & Ops** — Git & GitHub, Linux / VPS administration, Docker, JetBrains IDEs (WebStorm, PyCharm, DataGrip), browser automation, workflow automation (Zapier, n8n)
 
-## 🚀 Featured projects
+## Featured projects
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -45,7 +45,7 @@
 | BLACKTOSHI bot suite | APEX / SENTINEL / PREDICT — AI-assisted trading bots for Windows & Termux, plus a BSC token sniper and monitoring bots | Python, Web3 |
 | Chain Gen ID bot | Telegram group moderation & airdrop-research bot | Python, Telegram Bot API |
 
-## 📊 GitHub stats
+## GitHub stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=jacksonsaifudin&show_icons=true&theme=transparent" alt="GitHub stats" />
