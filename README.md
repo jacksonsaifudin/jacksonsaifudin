@@ -1,5 +1,6 @@
 <h1 align="center">blacktoshi</h1>
-<p align="center"><b>@jacksonsaifudin</b> · Indie builder · Semarang, Indonesia 🇮🇩</p>
+<p align="center"><b>@jacksonsaifudin</b> · Semarang, Indonesia 🇮🇩</p>
+<p align="center"><b>Full-Stack Developer · AI Engineer · Web3 & Bot Developer</b></p>
 <p align="center">I design and ship real software end-to-end — web apps, bots, and games — powered by modern AI tooling.<br/>Everything listed here is live, working software, not coursework.</p>
 
 ---
